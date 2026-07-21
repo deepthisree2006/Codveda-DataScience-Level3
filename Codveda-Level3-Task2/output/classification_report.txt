@@ -1,0 +1,11 @@
+               precision    recall  f1-score   support
+
+ Contentment        1.00      0.33      0.50         3
+  Excitement        0.50      0.67      0.57         6
+         Joy        0.88      0.78      0.82         9
+     Neutral        1.00      0.33      0.50         3
+   Positive         0.50      0.67      0.57         9
+
+     accuracy                           0.63        30
+    macro avg       0.78      0.56      0.59        30
+ weighted avg       0.71      0.63      0.63        30
